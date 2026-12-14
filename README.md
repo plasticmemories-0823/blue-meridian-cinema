@@ -8,6 +8,8 @@
 
 An unofficial RX-0 Unicorn Gundam Perfectibility fan film made with Blender 5.3 and Cycles. [Download the film and editable scenes](https://github.com/plasticmemories-0823/blue-meridian-cinema/releases/tag/v1.0.0) or follow the [English quick start](docs/quickstart-en.md).
 
+[欢迎精修与“三创”](LICENSE-ASSETS.md) · 代码 MIT · 模型、工程与画面等原创素材 CC BY 4.0
+
 ## 直接观看或编辑
 
 下表文件可单独下载。两份动画工程均已内嵌环境贴图，在 Blender 5.3 打开就能拖动时间轴，无需安装插件或启用脚本自动运行。按数字键盘 `0` 可切换摄影机与自由视角。
@@ -57,8 +59,13 @@ Invoke-WebRequest -Uri "https://github.com/plasticmemories-0823/blue-meridian-ci
 
 Git 源码包包含模型生成器、分时段动作与运镜、舱室、程序化天空、特效和后期工具。运行制作流程只需一份装配模型，可以下载，也可以[用源码构建](model/README.md)。两个动画工程可独立编辑，制作流程无需读取这两个文件。
 
-## 许可
+## 许可与“三创”
 
-本项目为非官方同人创作。原创代码使用 [MIT 许可证](LICENSE)，允许修改和商用，须保留版权和许可声明。角色、标志、模型、工程和画面等素材不在代码许可范围内。详见[素材与权利说明](NOTICE.md)。
+欢迎精修独角兽模型、重做变身镜头，或把发射井改成自己的场景。仓库与 Release（含 v1.0.0）中我们有权授权的内容均可修改、再发布和商用。
+
+- **原创代码**采用 [MIT](LICENSE)，请保留版权和许可声明。
+- **独立模型、Blender 工程、动画、画面、纹理、数据、文档等全部非代码内容**采用 [CC BY 4.0](LICENSE-ASSETS.md)。分享时请署名、附原作与许可链接，并注明改动。[复制署名示例](LICENSE-ASSETS.md#署名示例)
+
+本作为非官方同人创作。高达角色、原有机体设计、徽记、商标及音乐等第三方权利不在授权范围内。详见[素材与权利说明](NOTICE.md)。
 
 发布版没有音轨，不含配乐、拟音素材或参考视频。影片中有短时闪光和全白画面。

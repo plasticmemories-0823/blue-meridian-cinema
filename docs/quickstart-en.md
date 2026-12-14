@@ -32,6 +32,6 @@ python run.py frames 1038 1558 --cpu
 
 Look in `check/proof/`. Run `python run.py render --start 1048 --end 1048` for a full-resolution frame or `python run.py full` for the complete silent film at `transfer/Blue-Meridian-silent.mp4`. These use GPU Cycles by default. Add `--cpu` when needed. Allow tens of gigabytes for the full render. For custom installations, set `BM_OCIO` to Blender's `config.ocio` file and `FFMPEG_EXE` to an FFmpeg build with libx264. The production passes are split at frames 651 and 970, while the two editable scenes split at 827.
 
-The [MIT license](../LICENSE) applies to original source code only. See the [asset notice](../NOTICE.md) before reusing the artwork. The release contains no music or reference footage.
+Original code uses [MIT](../LICENSE). The standalone model, scenes, animation, footage, documentation and other licensable non-code material use [CC BY 4.0](../LICENSE-ASSETS.md), including v1.0.0 downloads. You may remix and redistribute this material commercially with attribution, source and license links, and a note of changes. [Third-party rights](../NOTICE.md) remain separate. The release contains no music or reference footage.
 
 [Project home](../README.md) · [Chinese shot guide](shots.md) · [Camera trajectory tools](../work/camera/README.md)

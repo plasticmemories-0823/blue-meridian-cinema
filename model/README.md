@@ -40,4 +40,6 @@ blender --background --factory-startup --disable-autoexec model/PG60_Blue.blend 
 | `finish.py`、`studio.py`、`photography.py`、`framing.py`、`bay_lens.py`、`preview.py` | 材质、灯光、相机、构图和局部预览 |
 | `audit.py` | 重新载入后的结构与运动检查 |
 
-MIT 许可仅适用于项目原创代码，不涵盖第三方角色、标志和参考资料。
+## 模型授权
+
+欢迎精修和“三创”。独立模型 `PG60_Blue.blend`（含 v1.0.0）及其网格、绑定、材质等非代码内容中，发布者有权授权的部分采用 [CC BY 4.0](../LICENSE-ASSETS.md)。允许修改、再发布和商用，公开分享时请署名、附原作与许可链接并注明改动。建模代码采用 [MIT](../LICENSE)。高达角色、原有机体设计和商标等[第三方权利](../NOTICE.md)另计。
