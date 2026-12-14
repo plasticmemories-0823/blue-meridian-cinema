@@ -1,0 +1,6 @@
+# External Python environment for grading and delivery. Blender uses its own Python.
+numpy==2.2.6
+opencv-python==4.13.0.92
+OpenEXR==3.5.2
+opencolorio==2.6.0
+imageio-ffmpeg==0.6.0
